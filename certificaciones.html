@@ -1,163 +1,40 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Contacto | Wilfredo Josue</title>
-
-    <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet" href="estilos_contacto.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificaciones | Wilfredo Josué</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-<!-- ================= HEADER ================= -->
-
 <header class="encabezado">
-
-    <div class="logo">
-        <img src="imagenes/logoinge.png" alt="Logo">
-    </div>
-
-    <nav class="menu">
-
-        <a href="index.html"
-           data-es="INICIO"
-           data-en="HOME">
-            INICIO
-        </a>
-
-    </nav>
-
-    <div class="idiomas">
-
-        <div class="idioma activo" id="btn-es">
-            ESP
-        </div>
-
-        <div class="idioma" id="btn-en">
-            ENG
-        </div>
-
-    </div>
-
+  <a class="logo" href="index.html"><img src="imagenes/logoingeblanco.png" alt="JosueInge"></a>
+  <nav class="menu"><a href="index.html#habilidades" data-es="Habilidades" data-en="Skills">Habilidades</a><a href="index.html#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a><a href="certificaciones.html" data-es="Certificaciones" data-en="Certifications">Certificaciones</a><a href="contacto.html" data-es="Contacto" data-en="Contact">Contacto</a></nav>
+  <div class="idiomas">
+    <button type="button" class="idioma activo" data-idioma="es">ESP</button>
+    <button type="button" class="idioma" data-idioma="en">ENG</button>
+  </div>
 </header>
-
-
-<!-- ================= CONTENIDO ================= -->
-
-<section class="contacto-container">
-
-    <h1 class="titulo-contacto"
-        data-es="CONTÁCTAME"
-        data-en="CONTACT ME">
-        CETIFICADOS
-    </h1>
-
-    <!--- === CERTIFICACIO 1 -->
-
-    <article class="certificacion">
-
-        <h2 class="nombre-certificacion"
-        data-es="Staff Organizador en Flisol 2026"
-        data-en="Organizing Staff at Flisol 2026">
-        Staff Organizador en Flisol 2026
-        </h2>
-
-        <p class="descripcion-certificacion"
-        data-es="Certificación adquirida en el Festival Latinoamericado de Instalacion de Software Libre, en donde se realizaron actividades de instalacion de software libre y se promovio el uso de tecnologias abiertas."
-        data-en="Certification acquired at the Latin American Free Software Installation Festival, where activities for installing free software were conducted and the use of open technologies was promoted.">
-        Certificacion adquirida en el Festival Latinoamericado de Instalacion de Software Libre, en donde se realizaron actividades de instalacion de software libre y se promovio el uso de tecnologias abiertas.
-        </p>
-
-        <div class="certificado-imagen">
-            <img src="imagenes/certificaciones/flisol.png"
-            alt="Certificación">
-        </div>
-
-    </article>
-
-    <div class="contacto-grid">
-
-<style>
-    /* ================= CERTIFICACIONES ================= */
-
-.certificaciones-container {
-    width: 100%;
-    max-width: 1100px;
-    margin: 60px auto 80px;
-    padding: 0 25px;
-    box-sizing: border-box;
-}
-
-
-/* TÍTULO PRINCIPAL */
-.titulo-certificaciones {
-    margin: 0 0 55px;
-    text-align: center;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 26px;
-    font-weight: 700;
-    color: #000;
-}
-
-
-/* CERTIFICACIÓN */
-
-.certificacion {
-    width: 100%;
-    margin-bottom: 90px;
-    text-align: center;
-}
-
-
-/* NOMBRE DE LA CERTIFICACIÓN */
-
-.nombre-certificacion {
-    margin: 0 0 15px;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 20px;
-    font-weight: 700;
-    color: #000;
-}
-
-
-/* DESCRIPCIÓN */
-
-.descripcion-certificacion {
-    max-width: 750px;
-    margin: 0 auto 35px;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.5;
-    color: #000;
-    text-align: center;
-}
-
-
-/* IMAGEN DEL CERTIFICADO */
-
-.certificado-imagen {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-
-.certificado-imagen img {
-    display: block;
-    width: 850px;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-}
-</style>
+<main>
+<section class="seccion">
+  <h1 data-es="Certificaciones" data-en="Certifications">Certificaciones</h1>
+  <!-- Para agregar otro certificado, copia el bloque <article> completo -->
+  <article class="tarjeta certificacion">
+    <h2 data-es="Staff Organizador en FLISoL 2026" data-en="Organizing Staff at FLISoL 2026">Staff Organizador en FLISoL 2026</h2>
+    <p data-es="Certificación obtenida en el Festival Latinoamericano de Instalación de Software Libre, donde se realizaron actividades de instalación de software libre y se promovió el uso de tecnologías abiertas." data-en="Certification obtained at the Latin American Free Software Installation Festival, where free software installation activities were held and the use of open technologies was promoted.">Certificación obtenida en el Festival Latinoamericano de Instalación de Software Libre, donde se realizaron actividades de instalación de software libre y se promovió el uso de tecnologías abiertas.</p>
+    <img src="imagenes/certificaciones/flisol.png" alt="Certificado FLISoL 2026">
+  </article>
+</section>
+</main>
+<footer class="footer">
+  <p>© 2026 JosueInge · PoweredBy: JosueInge</p>
+  <div class="redes">
+    <a href="https://github.com/JosueInge" target="_blank" rel="noopener noreferrer"><img src="imagenes/githublogo.png" alt="GitHub"></a>
+    <a href="https://www.linkedin.com/in/wilfredo-josue-sorto-44a41a3b6/" target="_blank" rel="noopener noreferrer"><img src="imagenes/linkedinblanco.png" alt="LinkedIn"></a>
+    <a href="mailto:usss008423@ugb.edu.sv"><img src="imagenes/email.png" alt="Correo"></a>
+    <a href="tel:+50370613814"><img src="imagenes/telefono.png" alt="Teléfono"></a>
+  </div>
+</footer>
 </body>
-
 </html>
